@@ -27,6 +27,9 @@
     "packages/*"
   ],
   "private": true,
+  "engines": {
+    "node": "26.x"
+  },
   "dependencies": {
     "tailwindcss-animated": "^1.0.1"
   }
